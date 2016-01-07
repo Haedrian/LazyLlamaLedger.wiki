@@ -49,7 +49,32 @@ To add a new entry, mouse to the + sign at the bottom, and either click on the G
 
 Item is for a brief description of the entry, the date determines what date the entry occured on. The category and subcategories are there for reporting purposes. You can add and edit categories and subcategories as we'll see later. Finally press "Insert" or "Insert and Close" to insert your entry.
 
+###Reports
+The reports interface is pretty simple. Choose a start date and an end date, and run the report. (Note that reports have a granularity of a month, so only the month and year portion of the dates are considered).
+
+The report has two parts - one part are a pair of tables showing a categorical breakdown of expenses and income per month.
+
+The second part shows the amount spent and the amount earned per month over the date range supplied. The bars represent income and expenditure, with the line showing their sum.
+
 ### Editing Categories
+To View, Edit and Add Categories, simply open the Category Section
+
+![](https://raw.githubusercontent.com/Haedrian/LazyLlamaLedger/master/Screenshots/catTab.PNG)
+
+Categories are listed in order, with their subcategories below them. To edit an existing category, click on it. To create a new one, mouse over to the + button and click it. The credit/edit interface will pop up
+
+![](https://raw.githubusercontent.com/Haedrian/LazyLlamaLedger/master/Screenshots/EditCat.PNG)
+
+Income/Expenditure may be set here. Note that once you save a category, this can't be changed.
+
+To rename a category, click on the name and type in a new one.
+To rename a subcategory, do the same.
+
+To delete an existing subcategory, click on the trash button. Note that if the subcategory was saved earlier, you can't 'delete' them, but you can make them inactive (shown by the striked-through text).
+
+To create a new subcategory, just click on the last box, type in the name and either press Tab, or click on the + button.
+
+When you're done, hit save.
 
 # What's coming up next
 * Recurring Payments
