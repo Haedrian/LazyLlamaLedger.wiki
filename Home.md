@@ -16,7 +16,8 @@ Lazy Llama Ledger comes in two parts. The server, and the webapp. The server is 
 3. Run the shortcut in the root folder
 4. If it is your first time, you will need to choose the location to save files in. Pick one, or cancel for a default to be chosen.
 5. Start using it. When you're done, simply close the application. 
-## Updating It
+
+# Updating It
 1. Download the latest version from the [Releases Page](https://github.com/Haedrian/LazyLlamaLedger/releases)
 2. Delete the previous version
 3. Unzip it to a folder of your choice
