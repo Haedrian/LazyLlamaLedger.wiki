@@ -9,6 +9,7 @@ Lazy Llama Ledger comes in two parts. The server, and the webapp. The server is 
 * Subcategories
 * Category and Subcategory Pie Chart Generation
 * Summary and Graphs over a number of months 
+* Collective Payments
 
 # Installing it
 1. Download the latest version from the [Releases Page](https://github.com/Haedrian/LazyLlamaLedger/releases)
