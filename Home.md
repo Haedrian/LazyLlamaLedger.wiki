@@ -80,6 +80,4 @@ When you're done, hit save.
 
 # What's coming up next
 * Recurring Payments
-* Payments spread over multiple months
-* Encryption and Authentication
 * Multiple Wallets
