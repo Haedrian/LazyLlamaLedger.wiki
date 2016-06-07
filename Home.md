@@ -9,7 +9,7 @@ Lazy Llama Ledger comes in two parts. The server, and the webapp. The server is 
 * Subcategories
 * Category and Subcategory Pie Chart Generation
 * Summary and Graphs over a number of months 
-* Collective Payments
+* Funds
 
 # Installing it
 1. Download the latest version from the [Releases Page](https://github.com/Haedrian/LazyLlamaLedger/releases)
@@ -78,6 +78,21 @@ To create a new subcategory, just click on the last box, type in the name and ei
 
 When you're done, hit save.
 
+### Funds
+
+Funds are a concept introduced in version 5. They are for saving up money for a particular cause over a long period of time. For instance, one can decide that they want to mark 10% of their monthly profit and put it towards a holiday fund.
+
+![](https://raw.githubusercontent.com/Haedrian/LazyLlamaLedger/master/Screenshots/newFund.PNG)
+
+Funds can have a minimum value, a maximum value, and a percentage defined. These define how much money is poured into the fund when the month is closed off.
+
+When the month is closed off (there is a button at the end of each month in the ledger view) - the system will take into account the profit amount, and distribute money amongst the funds. A setting allows funds to be given the minimum value, even if no profit was made that month.
+
+Ledger entries can now be performed against a fund. This will reduce or increase the fund total depending on the type of entry
+
+![](https://raw.githubusercontent.com/Haedrian/LazyLlamaLedger/master/Screenshots/funds.PNG)
+
+It is also possible to manually adjust the total in funds through the use of the "adjustment" button.
+
 # What's coming up next
 * Recurring Payments
-* Multiple Wallets
